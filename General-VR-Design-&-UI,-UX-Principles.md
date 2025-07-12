@@ -6,23 +6,21 @@
 
 1.3. Integrate GUI elements into the virtual environment or character. For example, weapon selection by grabbing a virtual backpack or holster.
 
-1.4. Avoid content in peripheral areas. Reduce neck strain with experiences that reward (but don't require) a significant degree of observation of the user's surroundings. It is also possible to restrict content that requires more time to focus to the center of vision, while content that requires less attention can be arranged in the peripheral areas of vision.
+1.4. Avoid placing content in peripheral areas. Restrict content that requires more time to focus on the center of vision, while content that requires less attention can be arranged in the peripheral areas of vision.
 
-1.5. Avoid placing content in peripheral areas. Restrict content that requires more time to focus on the center of vision, while content that requires less attention can be arranged in the peripheral areas of vision.
+1.5. Display text in UI in a size comfortable enough to be easily readable.
 
-1.6. Display text in UI in a size comfortable enough to be easily readable.
+1.6. Use gesture-activated wearable menus instead of static ones, as they occupy less space and help achieve a stronger sense of immersion.
 
-1.7. Use gesture-activated wearable menus instead of static ones, as they occupy less space and help achieve a stronger sense of immersion.
+1.7. Place the GUI in a way that surrounds the user to help with reading
 
-1.8. Place the GUI in a way that surrounds the user to help with reading
+1.8. Provide visual feedback on interactive elements, like hand shadows or hover effects.
 
-1.9. Provide visual feedback on interactive elements, like hand shadows or hover effects.
+1.9. Ensure interactive elements are adequately spaced and sized to make the interaction easy and avoid accidental selections.
 
-1.10. Ensure interactive elements are adequately spaced and sized to make the interaction easy and avoid accidental selections.
+1.10. Prevent hand occlusion of the UI by using transparency or adjusting element size so they are easily seen around the user's hands.
 
-1.11. Prevent hand occlusion of the UI by using transparency or adjusting element size so they are easily seen around the user's hands.
-
-1.12. Avoid pinning UIs to the user's view to prevent discomfort; if necessary, implement delayed following behavior.
+1.11. Avoid pinning UIs to the user's view to prevent discomfort; if necessary, implement delayed following behavior.
 
 | Feature | Oculus | Unity | Leap Motion |
 |---------|--------|-------|-------------|
